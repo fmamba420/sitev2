@@ -1,0 +1,1 @@
+import data from '@/lib/providers.json';export async function GET(req:Request){const {searchParams}=new URL(req.url);const id=searchParams.get('id');const match=(data as any).find((p:any)=>p.id===id)||(data as any)[0];return Response.json(match)}

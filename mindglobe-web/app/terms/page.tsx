@@ -1,0 +1,1 @@
+export default function P(){return(<section className='container py-12 prose max-w-3xl'><h1>Terms of Service</h1><p>MindGlobe connects clients and independent professionals. Providers are responsible for clinical care.</p></section>)}

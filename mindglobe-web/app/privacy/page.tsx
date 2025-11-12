@@ -1,0 +1,1 @@
+export default function P(){return(<section className='container py-12 prose max-w-3xl'><h1>Privacy Policy</h1><p>We collect the minimum necessary data for bookings and payments. Therapy content is never stored by MindGlobe.</p></section>)}

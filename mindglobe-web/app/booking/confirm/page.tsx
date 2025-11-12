@@ -1,0 +1,1 @@
+export default function C(){return(<section className='container py-12'><div className='card p-6 max-w-xl mx-auto text-center'><h1 className='text-2xl font-bold text-[#1E3E70]'>Booking confirmed</h1><p className='mt-2 text-slate-700'>You will receive an email with session details and a secure link.</p></div></section>)}

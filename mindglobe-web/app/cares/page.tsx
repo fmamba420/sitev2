@@ -1,0 +1,1 @@
+export default function C(){return(<section className='container py-12 prose max-w-3xl'><h1>MindGlobe Cares</h1><p>3–5% of each session funds access for those in need. Optional +€1 at checkout. Quarterly transparent reports.</p><h2>Goals</h2><ul><li>10,000+ subsidized hours (Y1)</li><li>100+ participating professionals</li><li>Public dashboard</li></ul></section>)}

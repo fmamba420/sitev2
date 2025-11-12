@@ -1,0 +1,54 @@
+[
+  {
+    "id": "emma-laine",
+    "name": "Emma Laine",
+    "specialty": "Depression",
+    "modalities": [
+      "CBT",
+      "Mindfulness"
+    ],
+    "languages": [
+      "Finnish",
+      "English"
+    ],
+    "city": "Helsinki, Finland",
+    "price": 85,
+    "img": "https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=800&auto=format&fit=crop&q=60",
+    "bio": "Licensed psychologist with 8+ years focusing on depression and life transitions."
+  },
+  {
+    "id": "paivi-korhonen",
+    "name": "Päivi Korhonen",
+    "specialty": "Anxiety",
+    "modalities": [
+      "ACT",
+      "CBT"
+    ],
+    "languages": [
+      "Finnish",
+      "English",
+      "Swedish"
+    ],
+    "city": "Helsinki, Finland",
+    "price": 90,
+    "img": "https://images.unsplash.com/photo-1544005313-1b29c9b4f32c?w=800&auto=format&fit=crop&q=60",
+    "bio": "Clinical psychologist helping clients manage anxiety and stress."
+  },
+  {
+    "id": "jussi-makinen",
+    "name": "Jussi Mäkinen",
+    "specialty": "Stress",
+    "modalities": [
+      "Psychodynamic",
+      "CBT"
+    ],
+    "languages": [
+      "Finnish",
+      "English"
+    ],
+    "city": "Tampere, Finland",
+    "price": 80,
+    "img": "https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?w=800&auto=format&fit=crop&q=60",
+    "bio": "Therapist focused on work-life balance and resilience."
+  }
+]

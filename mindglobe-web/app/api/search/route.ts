@@ -1,0 +1,1 @@
+import data from '@/lib/providers.json';export async function GET(req:Request){const {searchParams}=new URL(req.url);const q=(searchParams.get('q')||'').toLowerCase();const results=(data as any).filter((p:any)=>(p.name+p.specialty+p.city).toLowerCase().includes(q));return Response.json({results: results.length?results:data})}
